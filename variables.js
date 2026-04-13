@@ -24,7 +24,7 @@ console.log(myAge)
 
 // myHeight = 5.5
 // console.log(myHeight)
-
+//another comment to test git
 //DATATYPES : Primitive and Non-Primitive Data Types
 
 //Primitive Data Types: String, Number, Boolean, Null, Undefined
